@@ -1,3 +1,3 @@
-EKa linkki
-Toka linkki
-Kolmas
+* EKa linkki
+* Toka linkki
+* Kolmas
